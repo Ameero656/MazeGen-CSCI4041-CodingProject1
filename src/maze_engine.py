@@ -15,20 +15,22 @@ from models import Cell, Room
 from rooms import *
 
 OPEN: int = 0
-PLAYER: int = 3
+PLAYER: int = 1
+END: int = 2
 
 TOKEN_TO_STR: dict[int, str] = {
     OPEN: " ",
     PLAYER: "*",
+    END: "$"
 }
 
 class MazeEngine:
-    def __init__(self, size: tuple[int, int], start: tuple[int, int], rooms: list[Room]) -> None:
+    def __init__(self, size: tuple[int, int], start: tuple[int, int], end:tuple[int, int], rooms: list[Room]) -> None:
         self.rows, self.cols = size
-        self.reset_maze(start)
+        self.reset_maze(start, end)
         self.rooms = rooms
 
-    def reset_maze(self, start: tuple[int, int]) -> None:
+    def reset_maze(self, start: tuple[int, int], end:tuple[int, int]) -> None:
         """"""
         self.maze = [
             [Cell() for _ in range(self.cols)]
@@ -36,6 +38,7 @@ class MazeEngine:
         ]
 
         self.maze[start[0]][start[1]].player = True
+        self.maze[end[0]][end[1]].is_end = True
 
     def place_rooms(self, rng: random.Random, max_attempts: int = 100) -> list[list[tuple[int, int]]]:
         """Places rooms via trial-and-error. Returns a list of cell-coordinate lists for each placed room."""
@@ -44,7 +47,7 @@ class MazeEngine:
         def is_vacant(r_start: int, c_start: int, rows: int, cols: int) -> bool:
             for r in range(r_start, r_start + rows):
                 for c in range(c_start, c_start + cols):
-                    if self.maze[r][c].is_room:
+                    if self.maze[r][c].is_room or self.maze[r][c].is_end:
                         return False
             return True
 
@@ -101,7 +104,13 @@ class MazeEngine:
 
             for c in range(self.cols):
                 cell = self.maze[r][c]
-                token = TOKEN_TO_STR[PLAYER] if cell.player else TOKEN_TO_STR[OPEN]
+                if cell.player:
+                    token = TOKEN_TO_STR[PLAYER]
+                elif cell.is_end:
+                    token = TOKEN_TO_STR[END]
+                else:
+                    token = TOKEN_TO_STR[OPEN]
+
                 row_str += f" {token} "
 
                 # East wall (shared with (r, c + 1))
@@ -167,7 +176,7 @@ class MazeEngine:
                         direction == 3 and current_cell.west != adjacent_cell.east
                     )
                     
-                    if (inconsistent): self.remove_wall((r, c), (r+dr, c+dc)) # assume wall breaks overrides walls
+                    if (inconsistent): self.remove_wall((r, c), (r+dr, c+dc)) # assume wall breaks override loose walls
                      
 
     def generate_maze_kruskal(self, num_loops: int = 1, seed: int | None = None) -> None:
@@ -255,7 +264,7 @@ class MazeEngine:
 
 if __name__ == "__main__":
 
-    engine = MazeEngine(size=(8, 10), start=(0, 0), rooms=[room_2x1, room_2x2])
+    engine = MazeEngine(size=(9, 10), start=(4, 0), end=(4, 9), rooms=[room_2x1, room_2x2])
     engine.generate_maze_kruskal(num_loops=10, seed=42)
     print(engine.get_maze_str())
     engine.to_json("maze")

@@ -25,7 +25,7 @@ class MazeDecorator:
         max_extra_cost: int = 3,
         seed: int | None = None,
     ) -> None:
-        """"""
+        
         rng = random.Random(seed)
 
         for _ in range(pools):

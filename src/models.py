@@ -10,6 +10,7 @@ class Cell:
     west: bool = True
     player: bool = False
     is_room: bool = False
+    is_end: bool = False
     # terrain_cost: int = 1
 
 @dataclass 
@@ -28,4 +29,3 @@ class DecoratedCell:
     """"""
     cell: Cell
     cost: int
-    is_charger: bool = False
