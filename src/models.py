@@ -3,6 +3,7 @@ from dataclasses import dataclass
 
 @dataclass
 class Cell:
+    """"""
     north: bool = True
     south: bool = True
     east: bool = True
@@ -13,6 +14,7 @@ class Cell:
 
 @dataclass 
 class Room: # always rectangular rooms
+    """"""
     def __init__(self, room: list[list[Cell]]):
         self.room = room
         self.rows, self.cols = (len(room), len(room[0]))
@@ -20,3 +22,10 @@ class Room: # always rectangular rooms
     room: list[list[Cell]]
     rows: int
     cols: int
+
+@dataclass
+class DecoratedCell:
+    """"""
+    cell: Cell
+    cost: int
+    is_charger: bool = False

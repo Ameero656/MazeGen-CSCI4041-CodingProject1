@@ -1,4 +1,16 @@
+
+
+"""
+
+Project 1 - 
+
+"""
+
+
+
 import random
+import json
+from dataclasses import dataclass, asdict
 from models import Cell, Room
 from rooms import *
 
@@ -7,21 +19,17 @@ PLAYER: int = 3
 
 TOKEN_TO_STR: dict[int, str] = {
     OPEN: " ",
-    PLAYER: "O",
+    PLAYER: "*",
 }
 
-
-
-
-
-
-class Maze:
+class MazeEngine:
     def __init__(self, size: tuple[int, int], start: tuple[int, int], rooms: list[Room]) -> None:
         self.rows, self.cols = size
         self.reset_maze(start)
         self.rooms = rooms
 
     def reset_maze(self, start: tuple[int, int]) -> None:
+        """"""
         self.maze = [
             [Cell() for _ in range(self.cols)]
             for _ in range(self.rows)
@@ -70,6 +78,7 @@ class Maze:
 
 
     def get_maze_str(self) -> str:
+        """"""
         # Top border (check if top-row cells are rooms)
         top_str = "+"
         for c in range(self.cols):
@@ -137,6 +146,7 @@ class Maze:
             self.maze[r2][c2].east = False
 
     def clean_walls(self) -> None:
+        """"""
         def is_valid_cell(r: int, c: int):
             return r >= 0 and r < self.rows and c >=0 and c < self.cols
 
@@ -150,17 +160,18 @@ class Maze:
                 
                     adjacent_cell = self.maze[r+dr][c+dc]
 
-                    inconsistant = (
+                    inconsistent = (
                         direction == 0 and current_cell.north != adjacent_cell.south or
                         direction == 1 and current_cell.south != adjacent_cell.north or
                         direction == 2 and current_cell.east != adjacent_cell.west or
                         direction == 3 and current_cell.west != adjacent_cell.east
                     )
                     
-                    if (inconsistant): self.remove_wall((r, c), (r+dr, c+dc)) # assume wall breaks overrides walls
+                    if (inconsistent): self.remove_wall((r, c), (r+dr, c+dc)) # assume wall breaks overrides walls
                      
 
     def generate_maze_kruskal(self, num_loops: int = 1, seed: int | None = None) -> None:
+        """"""
         rng = random.Random(seed)
 
         self.place_rooms(rng)
@@ -215,9 +226,36 @@ class Maze:
         # add loops by removing a percentage of leftover walls
         for a, b in remaining_edges[:num_loops]:
             self.remove_wall(a, b)
+    
+    def to_json(self, filepath: str) -> None:
+        """"""
+        data = {
+            "rows": self.rows,
+            "cols": self.cols,
+            "grid": [[asdict(cell) for cell in row] for row in self.maze],
+        }
+        with open(filepath, "w") as f:
+            json.dump(data, f, indent=2)
+
+    @classmethod
+    def from_json(cls, filepath: str) -> "MazeEngine":
+        with open(filepath, "r") as f:
+            data = json.load(f)
+
+        engine = cls.__new__(cls)  # Bypass __init__ so we don't need start/rooms
+        engine.rows = data["rows"]
+        engine.cols = data["cols"]
+        engine.rooms = []
+        engine.maze = [
+            [Cell(**cell_data) for cell_data in row]
+            for row in data["grid"]
+        ]
+        return engine
+
 
 if __name__ == "__main__":
 
-    maze = Maze(size=(8, 10), start=(0, 0), rooms=[room_2x1, room_2x2])
-    maze.generate_maze_kruskal(num_loops=10, seed=42)
-    print(maze.get_maze_str())
+    engine = MazeEngine(size=(8, 10), start=(0, 0), rooms=[room_2x1, room_2x2])
+    engine.generate_maze_kruskal(num_loops=10, seed=42)
+    print(engine.get_maze_str())
+    engine.to_json("maze")
