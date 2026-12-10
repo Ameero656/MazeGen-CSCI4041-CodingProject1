@@ -1,5 +1,6 @@
 import random
-from dataclasses import dataclass
+from models import Cell, Room
+from rooms import *
 
 OPEN: int = 0
 PLAYER: int = 3
@@ -10,25 +11,7 @@ TOKEN_TO_STR: dict[int, str] = {
 }
 
 
-@dataclass
-class Cell:
-    north: bool = True
-    south: bool = True
-    east: bool = True
-    west: bool = True
-    player: bool = False
-    is_room: bool = False
-    # terrain_cost: int = 1
 
-@dataclass 
-class Room: # always rectangular rooms
-    def __init__(self, room: list[list[Cell]]):
-        self.room = room
-        self.rows, self.cols = (len(room), len(room[0]))
-
-    room: list[list[Cell]]
-    rows: int
-    cols: int
 
 
 
@@ -58,12 +41,12 @@ class Maze:
             return True
 
         for room in self.rooms:
-            if room.rows > self.rows or room.cols > self.cols:
+            if room.rows > self.rows - 2 or room.cols > self.cols - 2:
                 continue  # room is larger than the entire maze; skip
 
             for _ in range(max_attempts):
-                r_start = rng.randint(0, self.rows - room.rows)
-                c_start = rng.randint(0, self.cols - room.cols)
+                r_start = rng.randint(1, self.rows - room.rows - 1)
+                c_start = rng.randint(1, self.cols - room.cols - 1)
 
                 if is_vacant(r_start, c_start, room.rows, room.cols):
                     room_cells = []
@@ -153,16 +136,88 @@ class Maze:
             self.maze[r1][c1].west = False
             self.maze[r2][c2].east = False
 
+    def clean_walls(self) -> None:
+        def is_valid_cell(r: int, c: int):
+            return r >= 0 and r < self.rows and c >=0 and c < self.cols
 
-    def generate_maze_kruskal(self, loop_chance: float = 0.0, seed: int | None = None) -> None:
+        offsets = [(-1, 0), (1, 0), (0, 1), (0, -1)] # adjacent cells: north, south, east, west
+        
+        for r in range(self.rows):
+            for c in range(self.cols):
+                current_cell = self.maze[r][c]
+                for direction, (dr, dc) in enumerate(offsets):
+                    if not is_valid_cell(r+dr, c+dc): continue
+                
+                    adjacent_cell = self.maze[r+dr][c+dc]
+
+                    inconsistant = (
+                        direction == 0 and current_cell.north != adjacent_cell.south or
+                        direction == 1 and current_cell.south != adjacent_cell.north or
+                        direction == 2 and current_cell.east != adjacent_cell.west or
+                        direction == 3 and current_cell.west != adjacent_cell.east
+                    )
+                    
+                    if (inconsistant): self.remove_wall((r, c), (r+dr, c+dc)) # assume wall breaks overrides walls
+                     
+
+    def generate_maze_kruskal(self, num_loops: int = 1, seed: int | None = None) -> None:
         rng = random.Random(seed)
+
+        self.place_rooms(rng)
+        self.clean_walls()
+
+        parent: dict[tuple[int, int], tuple[int, int]] = {}
+
+        def find(x: tuple[int, int]) -> tuple[int, int]:
+            if parent.setdefault(x, x) != x:
+                parent[x] = find(parent[x])
+            return parent[x]
+
+        def union(a: tuple[int, int], b: tuple[int, int]) -> bool:
+            ra, rb = find(a), find(b)
+            if ra == rb:
+                return False
+            parent[ra] = rb
+            return True
+
+        
+        edges: list[tuple[tuple[int, int], tuple[int, int]]] = []
+        # union already-open passages and collect breakable walls
+        for r in range(self.rows):
+            for c in range(self.cols):
+                cell = self.maze[r][c]
+
+                # check east neighbor
+                if c + 1 < self.cols:
+                    east_cell = self.maze[r][c + 1]
+                    if not cell.east:
+                        union((r, c), (r, c + 1))
+                    elif not (cell.is_room or east_cell.is_room):
+                        edges.append(((r, c), (r, c + 1)))
+
+                # check south neighbor
+                if r + 1 < self.rows:
+                    south_cell = self.maze[r + 1][c]
+                    if not cell.south:
+                        union((r, c), (r + 1, c))
+                    elif not (cell.is_room or south_cell.is_room):
+                        edges.append(((r, c), (r + 1, c)))
+
+        # shuffle walls and run Kruskal's
+        rng.shuffle(edges)
+        remaining_edges = []
+        for a, b in edges:
+            if union(a, b):
+                self.remove_wall(a, b)
+            else:
+                remaining_edges.append((a, b))
+
+        # add loops by removing a percentage of leftover walls
+        for a, b in remaining_edges[:num_loops]:
+            self.remove_wall(a, b)
 
 if __name__ == "__main__":
 
-    room1 = Room(
-        [[Cell(is_room=True), Cell(is_room=True)]] # 1x2 room
-    )
-
-    maze = Maze(size=(4, 5), start=(0, 0), rooms=[room1])  
-    maze.place_rooms(random.Random())
+    maze = Maze(size=(8, 10), start=(0, 0), rooms=[room_2x1, room_2x2])
+    maze.generate_maze_kruskal(num_loops=10, seed=42)
     print(maze.get_maze_str())
