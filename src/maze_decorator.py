@@ -47,22 +47,34 @@ class MazeDecorator:
                         self.grid[r][c].cost += extra_cost
 
 
-    def paint_flood(self, maze_str: str):
+    def place_chargers(self, count: int, seed: int | None = None) -> None:
+        rng = random.Random(seed)
+        candidates = []
+        for row in self.grid:
+            for dc in row:
+                if not dc.cell.player and not dc.cell.is_end and not dc.is_charger:
+                    candidates.append(dc)
+
+        for dc in rng.sample(candidates, min(count, len(candidates))):
+            dc.is_charger = True
+
+    def paint_flood(self, maze_str: str) -> str:
         """"""
         canvas = [list(line) for line in maze_str.splitlines()]
 
         for r in range(self.rows):
             for c in range(self.cols):
-                cost = self.grid[r][c].cost
-                if cost <= 1:
-                    continue
 
+                dc = self.grid[r][c]
                 line_idx = 2 * r + 1
                 char_idx = 4 * c + 2
 
-                if canvas[line_idx][char_idx] == " ": # preserves existing tokens
-                    if cost <= 9: canvas[line_idx][char_idx] = str(cost) # draws the cost number (capped at 9)
-                    else: canvas[line_idx][char_idx] = "~" # 10 (max flood/cost)
+                if canvas[line_idx][char_idx] != " ":
+                    continue  # Preserve start and end (* and $)
+                if dc.is_charger:
+                    canvas[line_idx][char_idx] = "C" # charger symbol
+                elif dc.cost > 1:
+                    canvas[line_idx][char_idx] = str(dc.cost) if dc.cost <= 9 else "~"
 
         return "\n".join("".join(row) for row in canvas)
 
@@ -78,12 +90,44 @@ class MazeDecorator:
         with open(filepath, "w") as f:
             json.dump(data, f, indent=2)
 
+    @classmethod
+    def from_json(cls, filepath: str) -> "MazeDecorator":
+        with open(filepath, "r") as f:
+            data = json.load(f)
+
+        decorator = cls.__new__(cls)
+        decorator.rows = data["rows"]
+        decorator.cols = data["cols"]
+        decorator.grid = []
+        for row in data["grid"]:
+            grid_row = []
+            for item in row:
+                grid_row.append(
+                    DecoratedCell(
+                        cell=Cell(**item["cell"]),
+                        cost=item["cost"],
+                        is_charger=item.get("is_charger", False),
+                    )
+                )
+            decorator.grid.append(grid_row)
+            
+
+
+        engine = MazeEngine.__new__(MazeEngine)
+        engine.rows = decorator.rows
+        engine.cols = decorator.cols
+        engine.rooms = []
+        engine.maze = [[dc.cell for dc in row] for row in decorator.grid]
+        decorator.engine = engine
+
+        return decorator
     
 
 
 if __name__ == "__main__":
     decorator = MazeDecorator("maze")
-    decorator.flood_maze(4, (1.0, 3.0), max_extra_cost=10)
+    decorator.flood_maze(4, (1.0, 3.0), max_extra_cost=10, seed=42)
+    decorator.place_chargers(count=3, seed=42)
     base_str = decorator.engine.get_maze_str()
     print(decorator.paint_flood(base_str))
     decorator.to_json("decorated_maze")

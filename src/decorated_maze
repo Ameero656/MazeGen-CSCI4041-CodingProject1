@@ -13,7 +13,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 7,
+        "is_charger": false
       },
       {
         "cell": {
@@ -25,7 +26,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 5,
+        "is_charger": false
       },
       {
         "cell": {
@@ -37,7 +39,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -49,7 +52,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": true
       },
       {
         "cell": {
@@ -61,7 +65,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -73,7 +78,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -85,7 +91,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -97,7 +104,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -109,7 +117,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -121,7 +130,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       }
     ],
     [
@@ -135,7 +145,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 11,
+        "is_charger": false
       },
       {
         "cell": {
@@ -147,7 +158,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 7,
+        "is_charger": false
       },
       {
         "cell": {
@@ -159,7 +171,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 3,
+        "is_charger": false
       },
       {
         "cell": {
@@ -171,7 +184,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -183,7 +197,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": true
       },
       {
         "cell": {
@@ -195,7 +210,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -207,7 +223,8 @@
           "is_room": true,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -219,7 +236,8 @@
           "is_room": true,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -231,7 +249,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 11,
+        "is_charger": false
       },
       {
         "cell": {
@@ -243,7 +262,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       }
     ],
     [
@@ -257,7 +277,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 7,
+        "is_charger": false
       },
       {
         "cell": {
@@ -269,7 +290,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 5,
+        "is_charger": false
       },
       {
         "cell": {
@@ -281,7 +303,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -293,7 +316,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 3,
+        "is_charger": false
       },
       {
         "cell": {
@@ -305,7 +329,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -317,7 +342,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -329,7 +355,8 @@
           "is_room": true,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -341,7 +368,8 @@
           "is_room": true,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -353,7 +381,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -365,7 +394,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       }
     ],
     [
@@ -379,7 +409,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 3,
+        "is_charger": false
       },
       {
         "cell": {
@@ -391,7 +422,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -403,7 +435,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 3,
+        "is_charger": false
       },
       {
         "cell": {
@@ -415,7 +448,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 11,
+        "is_charger": false
       },
       {
         "cell": {
@@ -427,7 +461,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 3,
+        "is_charger": false
       },
       {
         "cell": {
@@ -439,7 +474,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -451,7 +487,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -463,7 +500,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -475,7 +513,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -487,7 +526,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       }
     ],
     [
@@ -501,7 +541,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -513,7 +554,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -525,7 +567,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -537,7 +580,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 2
+        "cost": 3,
+        "is_charger": false
       },
       {
         "cell": {
@@ -549,7 +593,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 5
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -561,7 +606,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 2
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -573,7 +619,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -585,7 +632,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -597,7 +645,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -609,7 +658,8 @@
           "is_room": false,
           "is_end": true
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       }
     ],
     [
@@ -623,7 +673,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -635,7 +686,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -647,7 +699,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -659,7 +712,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 5
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -671,7 +725,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 11
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -683,7 +738,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 5
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -695,7 +751,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 2
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -707,7 +764,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 3
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -719,7 +777,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 2
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -731,7 +790,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       }
     ],
     [
@@ -745,7 +805,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 11,
+        "is_charger": false
       },
       {
         "cell": {
@@ -757,7 +818,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -769,7 +831,8 @@
           "is_room": true,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -781,7 +844,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 2
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -793,7 +857,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 5
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -805,7 +870,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 3
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -817,7 +883,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 5
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -829,7 +896,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 7
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -841,7 +909,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 5
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -853,7 +922,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 2
+        "cost": 1,
+        "is_charger": false
       }
     ],
     [
@@ -867,7 +937,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 2,
+        "is_charger": false
       },
       {
         "cell": {
@@ -879,7 +950,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -891,7 +963,8 @@
           "is_room": true,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -903,7 +976,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -915,7 +989,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -927,7 +1002,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 3
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -939,7 +1015,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 7
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -951,7 +1028,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 14
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -963,7 +1041,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 13
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -975,7 +1054,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 9
+        "cost": 1,
+        "is_charger": false
       }
     ],
     [
@@ -989,7 +1069,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1001,7 +1082,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1013,7 +1095,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1025,7 +1108,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": true
       },
       {
         "cell": {
@@ -1037,7 +1121,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1049,7 +1134,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 2
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1061,7 +1147,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 5
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1073,7 +1160,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 12
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1085,7 +1173,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 18
+        "cost": 1,
+        "is_charger": false
       },
       {
         "cell": {
@@ -1097,7 +1186,8 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 17
+        "cost": 1,
+        "is_charger": false
       }
     ]
   ]

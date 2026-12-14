@@ -27,4 +27,5 @@ class Room: # always rectangular rooms
 class DecoratedCell:
     """"""
     cell: Cell
-    cost: int
+    cost: int = 1
+    is_charger: bool = False
