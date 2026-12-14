@@ -5,8 +5,11 @@ Project 2 - Stage 1
 """
 
 from maze_engine import MazeEngine
-from models import Cell, DecoratedCell
+from models import DecoratedCell, Cell
+from dataclasses import asdict
+
 import random, math
+import json
 
 class MazeDecorator:
     def __init__(self, filepath: str):
@@ -57,13 +60,25 @@ class MazeDecorator:
                 line_idx = 2 * r + 1
                 char_idx = 4 * c + 2
 
-                # Preserve the player token 'O' if it's on this cell
-                if canvas[line_idx][char_idx] == " ":
-                    # Shows the cost number (capped at 9)
-                    if cost <= 9: canvas[line_idx][char_idx] = str(cost)
-                    else: canvas[line_idx][char_idx] = "~"
+                if canvas[line_idx][char_idx] == " ": # preserves existing tokens
+                    if cost <= 9: canvas[line_idx][char_idx] = str(cost) # draws the cost number (capped at 9)
+                    else: canvas[line_idx][char_idx] = "~" # 10 (max flood/cost)
 
         return "\n".join("".join(row) for row in canvas)
+
+
+    def to_json(self, filepath: str) -> None:
+        """"""
+        data = {
+            "rows": self.rows,
+            "cols": self.cols,
+            "grid": [[asdict(cell) for cell in row] for row in self.grid],
+        }
+        
+        with open(filepath, "w") as f:
+            json.dump(data, f, indent=2)
+
+    
 
 
 if __name__ == "__main__":
@@ -71,3 +86,4 @@ if __name__ == "__main__":
     decorator.flood_maze(4, (1.0, 3.0), max_extra_cost=10)
     base_str = decorator.engine.get_maze_str()
     print(decorator.paint_flood(base_str))
+    decorator.to_json("decorated_maze")

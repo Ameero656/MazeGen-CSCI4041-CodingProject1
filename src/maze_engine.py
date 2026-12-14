@@ -10,7 +10,7 @@ Project 1 -
 
 import random
 import json
-from dataclasses import dataclass, asdict
+from dataclasses import asdict
 from models import Cell, Room
 from rooms import *
 

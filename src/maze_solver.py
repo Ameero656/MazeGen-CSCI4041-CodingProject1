@@ -1,11 +1,11 @@
 """
 
-Project 2 - Stage 2
+Project 2 - Stage 3
 
 """
 
 from maze_engine import MazeEngine
 
 class MazeSolver:
-    def __init__(self, filepath: str):
-        self.maze: list[list[int]] = MazeEngine.from_json(filepath)
+    def __init__(self, filepath):
+        pass

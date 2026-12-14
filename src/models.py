@@ -11,7 +11,6 @@ class Cell:
     player: bool = False
     is_room: bool = False
     is_end: bool = False
-    # terrain_cost: int = 1
 
 @dataclass 
 class Room: # always rectangular rooms
