@@ -127,7 +127,7 @@ class MazeDecorator:
 if __name__ == "__main__":
     decorator = MazeDecorator("maze")
     decorator.flood_maze(4, (1.0, 3.0), max_extra_cost=10, seed=42)
-    decorator.place_chargers(count=3, seed=42)
+    decorator.place_chargers(count=5, seed=42)
     base_str = decorator.engine.get_maze_str()
     print(decorator.paint_flood(base_str))
     decorator.to_json("decorated_maze")

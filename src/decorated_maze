@@ -423,7 +423,7 @@
           "is_end": false
         },
         "cost": 2,
-        "is_charger": false
+        "is_charger": true
       },
       {
         "cell": {
@@ -475,7 +475,7 @@
           "is_end": false
         },
         "cost": 1,
-        "is_charger": false
+        "is_charger": true
       },
       {
         "cell": {
