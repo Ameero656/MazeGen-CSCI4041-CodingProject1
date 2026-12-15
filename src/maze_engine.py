@@ -11,7 +11,7 @@ Project 1 -
 import random
 import json
 from dataclasses import asdict
-from models import Cell, Room
+from models import Cell, DecoratedCell, Room
 from rooms import *
 
 OPEN: int = 0
@@ -29,6 +29,20 @@ class MazeEngine:
         self.rows, self.cols = size
         self.reset_maze(start, end)
         self.rooms = rooms
+
+    @staticmethod
+    def find_endpoints(maze: list[list[DecoratedCell]], size: tuple[int, int]) -> tuple[tuple[int, int], tuple[int, int]]:
+        """finds start and finish for verify; pre-verification"""
+        start = end = None
+        for r in range(size[0]):
+            for c in range(size[1]):
+                if maze[r][c].cell.player:
+                    start = (r, c)
+                if maze[r][c].cell.is_end:
+                    end = (r, c)
+        if start is None or end is None:
+            raise ValueError("Maze must contain both a start (player) and an end cell.")
+        return start, end
 
     def reset_maze(self, start: tuple[int, int], end:tuple[int, int]) -> None:
         """"""
@@ -251,7 +265,7 @@ class MazeEngine:
         with open(filepath, "r") as f:
             data = json.load(f)
 
-        engine = cls.__new__(cls)  # Bypass __init__ so we don't need start/rooms
+        engine = cls.__new__(cls)  # bypass __init__ so don't need start/rooms
         engine.rows = data["rows"]
         engine.cols = data["cols"]
         engine.rooms = []

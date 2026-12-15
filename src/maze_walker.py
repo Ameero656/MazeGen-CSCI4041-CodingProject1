@@ -6,6 +6,7 @@ Project 2 - Stage 2
 
 from dataclasses import dataclass
 from maze_decorator import MazeDecorator
+from maze_engine import MazeEngine
 
 MOVES: dict[str, tuple[int, int, str]] = {
     "N": (-1, 0, "north"),
@@ -31,20 +32,9 @@ class MazeWalker:
         self.grid = self.decorator.grid
         self.rows = self.decorator.rows
         self.cols = self.decorator.cols
-        self.start, self.end = self.find_endpoints()
+        self.start, self.end = MazeEngine.find_endpoints(self.grid, (self.rows, self.cols))
 
-    def find_endpoints(self) -> tuple[tuple[int, int], tuple[int, int]]:
-        """finds start and finish for verify; pre-verification"""
-        start = end = None
-        for r in range(self.rows):
-            for c in range(self.cols):
-                if self.grid[r][c].cell.player:
-                    start = (r, c)
-                if self.grid[r][c].cell.is_end:
-                    end = (r, c)
-        if start is None or end is None:
-            raise ValueError("Maze must contain both a start (player) and an end cell.")
-        return start, end
+    
 
     def verify(self, route: list[str], max_battery: int) -> Run:
         """verifies a route given a player's max battery"""
@@ -93,7 +83,7 @@ class MazeWalker:
         for r, c in path:
             line_idx = 2 * r + 1
             char_idx = 4 * c + 2
-            # mark visited path cells with '.' without overwriting '*', '$', or 'C'
+            
             if canvas[line_idx][char_idx] not in ("*", "$", "C"):
                 canvas[line_idx][char_idx] = "."
 
