@@ -89,10 +89,4 @@ class MazeWalker:
 
         return "\n".join("".join(row) for row in canvas)
 
-
-if __name__ == "__main__":
-    walker = MazeWalker("decorated_maze")
-    result = walker.verify(["E", "S", "E"], max_battery=20)
-    print(result)
-    print(walker.paint_path(result.path))
         

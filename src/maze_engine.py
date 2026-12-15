@@ -10,9 +10,11 @@ Project 1 -
 
 import random
 import json
+import argparse
 from dataclasses import asdict
 from models import Cell, DecoratedCell, Room
 from rooms import *
+
 
 OPEN: int = 0
 PLAYER: int = 1
@@ -275,10 +277,23 @@ class MazeEngine:
         ]
         return engine
 
-
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--size", type=int, nargs=2, default=[9, 10], metavar=("R", "C"))
+    parser.add_argument("--start", type=int, nargs=2, default=[4, 0], metavar=("R", "C"))
+    parser.add_argument("--end", type=int, nargs=2, default=[4, 9], metavar=("R", "C"))
+    parser.add_argument("--loops", type=int, default=10)
+    parser.add_argument("--seed", type=int, default=None)
+    parser.add_argument("--out", type=str, default="maze")
 
-    engine = MazeEngine(size=(9, 10), start=(4, 0), end=(4, 9), rooms=[room_2x1, room_2x2])
-    engine.generate_maze_kruskal(num_loops=10, seed=42)
+    args = parser.parse_args()
+
+    engine = MazeEngine(
+        size=tuple(args.size),
+        start=tuple(args.start),
+        end=tuple(args.end),
+        rooms=[room_2x1, room_2x2],
+    )
+    engine.generate_maze_kruskal(num_loops=args.loops, seed=args.seed)
     print(engine.get_maze_str())
-    engine.to_json("maze")
+    engine.to_json(args.out)

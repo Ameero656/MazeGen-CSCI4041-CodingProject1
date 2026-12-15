@@ -7,9 +7,11 @@ Project 2 - Stage 1
 from maze_engine import MazeEngine
 from models import DecoratedCell, Cell
 from dataclasses import asdict
+from rooms import *
 
 import random, math
 import json
+import argparse
 
 class MazeDecorator:
     def __init__(self, filepath: str):
@@ -125,9 +127,26 @@ class MazeDecorator:
 
 
 if __name__ == "__main__":
-    decorator = MazeDecorator("maze")
-    decorator.flood_maze(4, (1.0, 3.0), max_extra_cost=10, seed=42)
-    decorator.place_chargers(count=5, seed=42)
+    
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--file", type=str, default="maze")
+    parser.add_argument("--pools", type=int, default=0)
+    parser.add_argument("--radi", type=int, nargs=2, default=[1.0, 3.0], metavar=("R", "C"))
+    parser.add_argument("--chargers", type=int, default=0)
+    parser.add_argument("--seed", type=int, default=None)
+    parser.add_argument("--out", type=str, default="decorated_maze")
+
+    args = parser.parse_args()
+
+    decorator = MazeDecorator(args.file)
+    decorator.flood_maze(
+        pools=args.pools, 
+        radi_range=args.radi, 
+        max_extra_cost=10, 
+        seed=args.seed
+    )
+    
+    decorator.place_chargers(count=args.chargers, seed=args.seed)
     base_str = decorator.engine.get_maze_str()
     print(decorator.paint_flood(base_str))
-    decorator.to_json("decorated_maze")
+    decorator.to_json(args.out)

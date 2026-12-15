@@ -4,7 +4,7 @@ Project 2 - Stage 3
 
 """
 
-import heapq
+import heapq, argparse
 from maze_decorator import MazeDecorator
 from maze_walker import MazeWalker, MOVES
 from maze_engine import MazeEngine
@@ -77,17 +77,22 @@ class MazeSolver:
 
 
 if __name__ == "__main__":
-    filepath = "decorated_maze"
-    max_battery = 25
 
-    solver = MazeSolver(filepath)
-    walker = MazeWalker(filepath)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--file", type=str, default="decorated_maze")
+    parser.add_argument("--battery", type=int, default=0)
 
-    route = solver.solve(max_battery=max_battery)
+    args = parser.parse_args()
+
+    solver = MazeSolver(args.file)
+    walker = MazeWalker(args.file)
+
+    route = solver.solve(max_battery=args.battery)
+    
     if route is None:
-        print(f"Exit is unreachable with max_battery={max_battery}.")
+        print(f"Exit is unreachable with max_battery={args.battery}.")
     else:
-        result = walker.verify(route, max_battery=max_battery)
+        result = walker.verify(route, max_battery=args.battery)
         print(f"Route ({len(route)} moves): {''.join(route)}")
         print(f"Verification: {result.valid} — {result.reason} (battery left: {result.remaining_battery})")
         print(walker.paint_path(result.path))
