@@ -131,7 +131,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--file", type=str, default="maze")
     parser.add_argument("--pools", type=int, default=0)
-    parser.add_argument("--radi", type=int, nargs=2, default=[1.0, 3.0], metavar=("R", "C"))
+    parser.add_argument("--radi", type=float, nargs=2, default=[1.0, 3.0], metavar=("R", "C"))
     parser.add_argument("--chargers", type=int, default=0)
     parser.add_argument("--seed", type=int, default=None)
     parser.add_argument("--out", type=str, default="decorated_maze")

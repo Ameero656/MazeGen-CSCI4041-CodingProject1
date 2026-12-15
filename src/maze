@@ -1,78 +1,399 @@
 {
-  "rows": 5,
-  "cols": 6,
+  "rows": 9,
+  "cols": 10,
   "grid": [
     [
       {
         "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
         "south": false,
         "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      }
+    ],
+    [
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      }
+    ],
+    [
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      }
+    ],
+    [
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      }
+    ],
+    [
+      {
+        "north": false,
+        "south": true,
+        "east": true,
         "west": true,
         "player": true,
         "is_room": false,
         "is_end": false
       },
       {
-        "north": true,
-        "south": false,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": false,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": false,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": true,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": false,
-        "east": true,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      }
-    ],
-    [
-      {
         "north": false,
         "south": true,
-        "east": false,
+        "east": true,
         "west": true,
         "player": false,
         "is_room": false,
         "is_end": false
       },
       {
-        "north": false,
-        "south": true,
+        "north": true,
+        "south": false,
         "east": true,
-        "west": false,
+        "west": true,
         "player": false,
         "is_room": false,
         "is_end": false
@@ -107,57 +428,10 @@
       {
         "north": false,
         "south": false,
-        "east": true,
-        "west": true,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      }
-    ],
-    [
-      {
-        "north": true,
-        "south": true,
         "east": false,
         "west": true,
         "player": false,
         "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": false,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": true,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": false,
-        "east": true,
-        "west": false,
-        "player": false,
-        "is_room": true,
-        "is_end": false
-      },
-      {
-        "north": false,
-        "south": false,
-        "east": true,
-        "west": true,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": false,
-        "south": true,
-        "east": false,
-        "west": true,
-        "player": false,
-        "is_room": true,
         "is_end": false
       },
       {
@@ -168,12 +442,10 @@
         "player": false,
         "is_room": false,
         "is_end": false
-      }
-    ],
-    [
+      },
       {
-        "north": true,
-        "south": false,
+        "north": false,
+        "south": true,
         "east": true,
         "west": true,
         "player": false,
@@ -183,103 +455,379 @@
       {
         "north": false,
         "south": true,
-        "east": false,
-        "west": true,
-        "player": false,
-        "is_room": true,
-        "is_end": false
-      },
-      {
-        "north": false,
-        "south": true,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": true,
-        "is_end": false
-      },
-      {
-        "north": false,
-        "south": false,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": true,
-        "east": true,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": false,
-        "south": false,
         "east": true,
         "west": true,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      }
-    ],
-    [
-      {
-        "north": false,
-        "south": true,
-        "east": false,
-        "west": true,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": true,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": true,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": false,
-        "south": true,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": true,
-        "south": true,
-        "east": false,
-        "west": false,
-        "player": false,
-        "is_room": false,
-        "is_end": false
-      },
-      {
-        "north": false,
-        "south": true,
-        "east": true,
-        "west": false,
         "player": false,
         "is_room": false,
         "is_end": true
+      }
+    ],
+    [
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": true,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      }
+    ],
+    [
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": true,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": true,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      }
+    ],
+    [
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": true,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": true,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": false,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      }
+    ],
+    [
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": true,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": true,
+        "south": true,
+        "east": false,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
+      },
+      {
+        "north": false,
+        "south": true,
+        "east": true,
+        "west": false,
+        "player": false,
+        "is_room": false,
+        "is_end": false
       }
     ]
   ]

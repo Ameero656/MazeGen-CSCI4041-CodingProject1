@@ -1,13 +1,541 @@
 {
-  "rows": 5,
-  "cols": 6,
+  "rows": 9,
+  "cols": 10,
   "grid": [
     [
       {
         "cell": {
           "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
           "south": false,
           "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 5,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 7,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 5,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 11,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 7,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 11,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 7,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
           "west": true,
           "player": true,
           "is_room": false,
@@ -18,95 +546,28 @@
       },
       {
         "cell": {
-          "north": true,
-          "south": false,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": false,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": true
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": false,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": true,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": false,
-          "east": true,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      }
-    ],
-    [
-      {
-        "cell": {
           "north": false,
           "south": true,
-          "east": false,
+          "east": true,
           "west": true,
           "player": false,
           "is_room": false,
           "is_end": false
         },
-        "cost": 1,
+        "cost": 2,
         "is_charger": false
       },
       {
         "cell": {
-          "north": false,
-          "south": true,
+          "north": true,
+          "south": false,
           "east": true,
-          "west": false,
+          "west": true,
           "player": false,
           "is_room": false,
           "is_end": false
         },
-        "cost": 1,
+        "cost": 5,
         "is_charger": false
       },
       {
@@ -119,7 +580,7 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1,
+        "cost": 7,
         "is_charger": false
       },
       {
@@ -132,7 +593,7 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1,
+        "cost": 5,
         "is_charger": false
       },
       {
@@ -145,87 +606,20 @@
           "is_room": true,
           "is_end": false
         },
-        "cost": 1,
+        "cost": 4,
         "is_charger": false
       },
       {
         "cell": {
           "north": false,
           "south": false,
-          "east": true,
-          "west": true,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      }
-    ],
-    [
-      {
-        "cell": {
-          "north": true,
-          "south": true,
           "east": false,
           "west": true,
           "player": false,
           "is_room": false,
           "is_end": false
         },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": false,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": true,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": false,
-          "east": true,
-          "west": false,
-          "player": false,
-          "is_room": true,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": true
-      },
-      {
-        "cell": {
-          "north": false,
-          "south": false,
-          "east": true,
-          "west": true,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": false,
-          "south": true,
-          "east": false,
-          "west": true,
-          "player": false,
-          "is_room": true,
-          "is_end": false
-        },
-        "cost": 1,
+        "cost": 5,
         "is_charger": false
       },
       {
@@ -238,154 +632,20 @@
           "is_room": false,
           "is_end": false
         },
-        "cost": 1,
-        "is_charger": false
-      }
-    ],
-    [
-      {
-        "cell": {
-          "north": true,
-          "south": false,
-          "east": true,
-          "west": true,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": false,
-          "south": true,
-          "east": false,
-          "west": true,
-          "player": false,
-          "is_room": true,
-          "is_end": false
-        },
-        "cost": 1,
+        "cost": 3,
         "is_charger": true
       },
       {
         "cell": {
           "north": false,
           "south": true,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": true,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": false,
-          "south": false,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": true,
-          "east": true,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": false,
-          "south": false,
           "east": true,
           "west": true,
           "player": false,
           "is_room": false,
           "is_end": false
         },
-        "cost": 1,
-        "is_charger": false
-      }
-    ],
-    [
-      {
-        "cell": {
-          "north": false,
-          "south": true,
-          "east": false,
-          "west": true,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": true,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": true,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": false,
-          "south": true,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
-        "is_charger": false
-      },
-      {
-        "cell": {
-          "north": true,
-          "south": true,
-          "east": false,
-          "west": false,
-          "player": false,
-          "is_room": false,
-          "is_end": false
-        },
-        "cost": 1,
+        "cost": 2,
         "is_charger": false
       },
       {
@@ -393,13 +653,541 @@
           "north": false,
           "south": true,
           "east": true,
-          "west": false,
+          "west": true,
           "player": false,
           "is_room": false,
           "is_end": true
         },
         "cost": 1,
         "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 2,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 5,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": true,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 11,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 5,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 3,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": true,
+          "is_end": false
+        },
+        "cost": 7,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": true,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 5,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 5,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 3,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 3,
+        "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 7,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": true,
+          "is_end": false
+        },
+        "cost": 11,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": true,
+          "is_end": false
+        },
+        "cost": 7,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 4,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 3,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": false,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 11,
+        "is_charger": false
+      }
+    ],
+    [
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 3,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 7,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 6,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": true,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 3,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": false
+      },
+      {
+        "cell": {
+          "north": true,
+          "south": true,
+          "east": false,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 1,
+        "is_charger": true
+      },
+      {
+        "cell": {
+          "north": false,
+          "south": true,
+          "east": true,
+          "west": false,
+          "player": false,
+          "is_room": false,
+          "is_end": false
+        },
+        "cost": 3,
+        "is_charger": true
       }
     ]
   ]
